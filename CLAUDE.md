@@ -3,7 +3,7 @@
 Dependency cooldown settings: one wait in, the exact setting per tool out, plus a
 checker for existing configs. Static, no backend, no build step.
 
-**Domain:** treve.neorgon.com (reserved in CNAME, not published) · **Port:** 8907
+**Domain:** treve.neorgon.com · **Port:** 8907
 
 ## Run
 
@@ -48,10 +48,7 @@ The generated npm, pnpm, Yarn, Bun, Deno, uv, pip, Poetry and PDM settings were 
 real tools with a 200 day wait: each one picked the newest version older than that. Cargo,
 Bundler, Composer, NuGet, Renovate and Dependabot were checked against their docs only.
 
-## Before publishing
+## Makefile
 
-The Makefile is still the stamped template: its default port is 8000 and it has no test
-target. Port 8907 was free on 2026-12-28 but is not in `scripts/repo-tools.sh`.
-
-Fleet registration has not been done: port, registry entry, hub card, favicon glyph,
-og image and GitHub repo. `scripts/scaffold.py --existing` does the mechanical half.
+Still the stamped template: its default port is 8000 and it has no test target, so pass
+`PORT=8907`.

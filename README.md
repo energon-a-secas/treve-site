@@ -37,7 +37,7 @@ npm, `10080` in pnpm and `604800` in Bun. Treve writes the right line for each
 one, and reads the configs you already have to tell you how long they really
 wait.
 
-**Domain:** treve.neorgon.com (not published yet)
+**Live:** [treve.neorgon.com](https://treve.neorgon.com/)
 
 ---
 
